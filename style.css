@@ -23,8 +23,8 @@ h2 { font-size: 1.25rem; margin: 32px 0 8px; }
 .hero { text-align: center; }
 .hero img { width: 160px; height: 160px; border-radius: 36px; display: block; margin: 0 auto 24px; }
 .tagline { font-size: 1.2rem; color: var(--text-2); margin: 0 0 28px; }
-.store { display: inline-block; background: var(--accent); color: #0E1014; font-weight: 600; text-decoration: none; padding: 12px 24px; border-radius: 12px; }
-.store:hover { filter: brightness(1.1); }
+.badge { display: inline-block; }
+.hero .badge img { width: 162px; height: 54px; border-radius: 0; margin: 0; display: block; }
 .card { background: var(--surface); border-radius: 16px; padding: 20px 22px; margin: 28px 0; }
 .card h2 { margin-top: 0; }
 ul { padding-left: 1.2em; }
